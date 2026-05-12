@@ -1,50 +1,109 @@
-# Welcome to your Expo app 👋
+# 📝 Notes App UI - Expo & React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern Notes App UI built using **Expo** and **React Native** with support for:
 
-## Get started
+- 🌙 Dark / Light Theme
+- 🔍 Search Bar UI
+- 📋 FlatList Notes Rendering
+- ✨ Modern Card Design
+- 📱 Responsive Mobile Layout
+- ⚡ Pressable Card Animation
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+# 📸 Preview
 
-2. Start the app
+## Dark Mode
 
-   ```bash
-   npx expo start
-   ```
+![App Preview](./assets/images/darkMode.jpeg)
 
-In the output, you'll find options to open the app in a
+# Light Mode
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+![App Preview](./assets/images/lightMode.jpeg)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+# 🎥 Demo Video
 
-When you're ready, run:
+Add your demo video like this:
 
-```bash
-npm run reset-project
+```md
+https://github.com/user-attachments/assets/your-video-link
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+OR
 
-## Learn more
+```md
+https://youtu.be/your-video-link
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Example:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+[▶ Watch Demo Video](./assets/images/video.mp4)
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+# 🚀 Features
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Dynamic Theme Switching
+- Smooth Pressable Animations
+- FlatList Performance Optimization
+- Reusable Styling System
+- Modern UI Design
+- Search Input Component
+
+---
+
+# 🛠️ Tech Stack
+
+- React Native
+- Expo
+- TypeScript
+- FlatList
+- StyleSheet API
+
+---
+
+# 📂 Folder Structure
+
+```bash
+project/
+│
+├── app/
+│   └── index.tsx
+│
+├── README.md
+└── package.json
+```
+
+---
+
+# ⚙️ Installation
+
+```bash
+git clone https://github.com/your-username/notes-app.git
+
+cd notes-app
+
+npm install
+
+npx expo start
+```
+
+---
+
+# 📱 Run on Device
+
+Install Expo Go:
+
+- Android → Google Play Store
+- iPhone → App Store
+
+Then scan the QR code from terminal.
+
+---
+
+
+# 👨‍💻 Author
+
+Built by Dipanjan Roy 🚀
