@@ -39,7 +39,7 @@ https://youtu.be/your-video-link
 
 Example:
 
-[▶ Watch Demo Video](./assets/images/video.mp4)
+[▶ Watch Demo Video](https://x.com/Dipanjan1572003/status/2054180440790179873)
 
 ---
 
